@@ -84,7 +84,7 @@ function render(s) {
   const W = 840, CELL = 13, X0 = 56, Y0 = 104, out = [];
   const t = (x, y, txt, fill = C.fg, extra = '') => out.push(`<text x="${x}" y="${y}" fill="${fill}"${extra}>${esc(txt)}</text>`);
   // abas
-  ['Overview', 'Models', 'Activity'].reduce((x, tab, k) => {
+  ['Overview'].reduce((x, tab, k) => {
     const w = tab.length * 8.4 + 20;
     if (!k) out.push(`<rect x="${x}" y="20" width="${w}" height="24" rx="4" fill="${C.acc}"/>`);
     t(x + 10, 37, tab, k ? C.dim : C.bg, k ? '' : ' font-weight="bold"');
