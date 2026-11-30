@@ -18,7 +18,7 @@ jobs:
           node-version: 22
       - run: node scripts/stats.mjs
         env:
-          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
       - name: Commit if changed
         run: |
           git diff --quiet -- stats.svg && git ls-files --error-unmatch stats.svg >/dev/null 2>&1 && exit 0
