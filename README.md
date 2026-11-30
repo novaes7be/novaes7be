@@ -54,6 +54,10 @@ Estudante de Desenvolvimento de Software na FATEC, com foco em desenvolvimento b
 ## GitHub Statistics
 
 <p align="center">
+  <img src="./stats.svg" width="100%" alt="GitHub stats" />
+</p>
+
+<p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=novaes7be&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400"
     alt="GitHub statistics"
