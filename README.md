@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Bernardo Novaes — Java Backend Developer">
+<img src="./banner.svg?v=2" width="100%" alt="Bernardo Novaes — Java Backend Developer">
 
 <p>
   <a href="https://bernardonovaes.vercel.app/#home"><img src="https://img.shields.io/badge/Portfolio-e08a5f?style=for-the-badge&logo=vercel&logoColor=2b2d3a&labelColor=e08a5f" alt="Portfolio"></a>
