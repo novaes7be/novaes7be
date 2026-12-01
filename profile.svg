@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1158" viewBox="0 0 880 1158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<rect x="0.5" y="0.5" width="879" height="1157" rx="12" fill="#2b2d3a" stroke="#3d4052"/>
+<text x="48" y="96" fill="#e6e6e6" font-size="40" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">Bernardo Novaes</text>
+<text x="48" y="130" fill="#8b8fa3" font-size="15">Java Backend Developer</text>
+<text x="48" y="176" fill="#e6e6e6" font-size="19" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">I build organized, secure and scalable</text>
+<text x="48" y="204" fill="#e6e6e6" font-size="19" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">backends with Java and Spring Boot.</text>
+<path d="M48 237 l9 -5 l9 5 l-9 5 z M52 241 v5 q5 3 10 0 v-5" fill="#e08a5f"/>
+<text x="76" y="246" fill="#e6e6e6" font-size="16" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">Software Development</text>
+<text x="76" y="268" fill="#8b8fa3" font-size="13">In progress · FATEC Osasco</text>
+<path d="M58 283 l-8 10 h6 l-2 9 l8 -11 h-6 z" fill="#e08a5f"/>
+<text x="76" y="298" fill="#e6e6e6" font-size="16" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">Java &amp; Spring Boot</text>
+<text x="76" y="320" fill="#8b8fa3" font-size="13">REST APIs · JPA · Hibernate</text>
+<rect x="497" y="84" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="497" y="97" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="497" y="110" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="497" y="123" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="497" y="136" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="497" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="497" y="162" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="510" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="510" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="510" y="110" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="510" y="123" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="510" y="136" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="510" y="149" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="510" y="162" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="523" y="84" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="523" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="523" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="523" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="523" y="136" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="523" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="523" y="162" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="536" y="84" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="536" y="97" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="536" y="110" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="536" y="123" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="536" y="136" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="536" y="149" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="536" y="162" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<text x="549" y="74" fill="#8b8fa3" font-size="11">jul</text>
+<rect x="549" y="84" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="549" y="97" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="549" y="110" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="549" y="123" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="549" y="136" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="549" y="149" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="549" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="562" y="84" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="562" y="97" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="562" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="562" y="123" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="562" y="136" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="562" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="562" y="162" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="575" y="84" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="575" y="97" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="575" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="575" y="123" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="575" y="136" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="575" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="575" y="162" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="588" y="84" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="588" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="588" y="110" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="588" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="588" y="136" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="588" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="588" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<text x="601" y="74" fill="#8b8fa3" font-size="11">aug</text>
+<rect x="601" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="601" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="601" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="601" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="601" y="136" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="601" y="149" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="601" y="162" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="614" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="614" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="614" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="614" y="123" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="614" y="136" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="614" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="614" y="162" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="627" y="84" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="627" y="97" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="627" y="110" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="627" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="627" y="136" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="627" y="149" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="627" y="162" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="640" y="84" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="640" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="640" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="640" y="123" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="640" y="136" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="640" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="640" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="653" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="653" y="97" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="653" y="110" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="653" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="653" y="136" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="653" y="149" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="653" y="162" width="10" height="10" rx="2" fill="#e08a5f"/>
+<text x="666" y="74" fill="#8b8fa3" font-size="11">sep</text>
+<rect x="666" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="666" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="666" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="666" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="666" y="136" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="666" y="149" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="666" y="162" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="679" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="679" y="97" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="679" y="110" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="679" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="679" y="136" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="679" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="679" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="692" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="692" y="97" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="692" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="692" y="123" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="692" y="136" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="692" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="692" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="705" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="705" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="705" y="110" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="705" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="705" y="136" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="705" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="705" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<text x="718" y="74" fill="#8b8fa3" font-size="11">oct</text>
+<rect x="718" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="718" y="97" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="718" y="110" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="718" y="123" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="718" y="136" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="718" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="718" y="162" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="731" y="84" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="731" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="731" y="110" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="731" y="123" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="731" y="136" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="731" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="731" y="162" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="744" y="84" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="744" y="97" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="744" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="744" y="123" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="744" y="136" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="744" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="744" y="162" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="757" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="757" y="97" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="757" y="110" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="757" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="757" y="136" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="757" y="149" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="757" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<text x="770" y="74" fill="#8b8fa3" font-size="11">nov</text>
+<rect x="770" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="770" y="97" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="770" y="110" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="770" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="770" y="136" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="770" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="770" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="783" y="84" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="783" y="97" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="783" y="110" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="783" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="783" y="136" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="783" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="783" y="162" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="796" y="84" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="796" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="796" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="796" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="796" y="136" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="796" y="149" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="796" y="162" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="809" y="84" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="809" y="97" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="809" y="110" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="809" y="123" width="10" height="10" rx="2" fill="#33364a"/>
+<rect x="809" y="136" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="809" y="149" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="809" y="162" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="822" y="84" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="822" y="97" width="10" height="10" rx="2" fill="#e08a5f"/>
+<rect x="822" y="110" width="10" height="10" rx="2" fill="#33364a"/>
+<text x="497" y="221" fill="#e08a5f" font-size="38" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">1,211</text>
+<text x="497" y="245" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">contributions in the last 12 months</text>
+<rect x="780" y="235" width="10" height="10" rx="2" fill="#5a3a2c"/>
+<rect x="794" y="235" width="10" height="10" rx="2" fill="#8f5638"/>
+<rect x="808" y="235" width="10" height="10" rx="2" fill="#c2714a"/>
+<rect x="822" y="235" width="10" height="10" rx="2" fill="#e08a5f"/>
+<line x1="48" y1="366" x2="832" y2="366" stroke="#3d4052"/>
+<text x="48" y="410" fill="#8b8fa3" font-size="12" letter-spacing="3">WHAT I DO</text>
+<text x="464" y="410" fill="#8b8fa3" font-size="12" letter-spacing="3">BY THE NUMBERS</text>
+<line x1="48" y1="444" x2="62" y2="444" stroke="#e08a5f" stroke-width="2"/>
+<text x="76" y="450" fill="#e6e6e6" font-size="17" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">REST APIs with Java and Spring Boot</text>
+<line x1="48" y1="482" x2="62" y2="482" stroke="#e08a5f" stroke-width="2"/>
+<text x="76" y="488" fill="#e6e6e6" font-size="17" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">Relational and NoSQL databases</text>
+<line x1="48" y1="520" x2="62" y2="520" stroke="#e08a5f" stroke-width="2"/>
+<text x="76" y="526" fill="#e6e6e6" font-size="17" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">Containerization with Docker</text>
+<line x1="48" y1="558" x2="62" y2="558" stroke="#e08a5f" stroke-width="2"/>
+<text x="76" y="564" fill="#e6e6e6" font-size="17" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">Mobile apps with Flutter</text>
+<rect x="464" y="428" width="178" height="70" rx="8" fill="#252734" stroke="#3d4052"/>
+<text x="480" y="462" fill="#e6e6e6" font-size="26" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">18</text>
+<text x="480" y="484" fill="#8b8fa3" font-size="13" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">public repositories</text>
+<rect x="654" y="428" width="178" height="70" rx="8" fill="#252734" stroke="#3d4052"/>
+<text x="670" y="462" fill="#e6e6e6" font-size="26" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">25</text>
+<text x="670" y="484" fill="#8b8fa3" font-size="13" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">pull requests opened</text>
+<rect x="464" y="510" width="178" height="70" rx="8" fill="#252734" stroke="#3d4052"/>
+<text x="480" y="544" fill="#e6e6e6" font-size="26" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">197</text>
+<text x="480" y="566" fill="#8b8fa3" font-size="13" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">days with contributions</text>
+<rect x="654" y="510" width="178" height="70" rx="8" fill="#252734" stroke="#3d4052"/>
+<text x="670" y="544" fill="#e6e6e6" font-size="26" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">12</text>
+<text x="670" y="566" fill="#8b8fa3" font-size="13" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">day streak (record)</text>
+<line x1="48" y1="622" x2="832" y2="622" stroke="#3d4052"/>
+<text x="48" y="666" fill="#8b8fa3" font-size="12" letter-spacing="3">FEATURED PROJECTS</text>
+<text x="464" y="666" fill="#8b8fa3" font-size="12" letter-spacing="3">EVERYDAY STACK</text>
+<rect x="48" y="688" width="96" height="76" rx="8" fill="#252734" stroke="#3d4052"/>
+<text x="96" y="733" fill="#e08a5f" font-size="18" font-weight="bold" text-anchor="middle">RL</text>
+<text x="164" y="708" fill="#e6e6e6" font-size="18" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">RateLimiter</text>
+<text x="164" y="730" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">Rate-limiting concepts and request</text>
+<text x="164" y="749" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">control.</text>
+<text x="164" y="770" fill="#e08a5f" font-size="13">novaes7be/RateLimiter ↗</text>
+<line x1="48" y1="776" x2="432" y2="776" stroke="#3d4052" stroke-dasharray="4 4"/>
+<rect x="48" y="788" width="96" height="76" rx="8" fill="#252734" stroke="#3d4052"/>
+<text x="96" y="833" fill="#e08a5f" font-size="18" font-weight="bold" text-anchor="middle">BA</text>
+<text x="164" y="808" fill="#e6e6e6" font-size="18" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">Biblioteca API</text>
+<text x="164" y="830" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">REST API for backend resource</text>
+<text x="164" y="849" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">management.</text>
+<text x="164" y="870" fill="#e08a5f" font-size="13">novaes7be/Biblioteca-API ↗</text>
+<line x1="48" y1="876" x2="432" y2="876" stroke="#3d4052" stroke-dasharray="4 4"/>
+<rect x="48" y="888" width="96" height="76" rx="8" fill="#252734" stroke="#3d4052"/>
+<text x="96" y="933" fill="#e08a5f" font-size="18" font-weight="bold" text-anchor="middle">US</text>
+<text x="164" y="908" fill="#e6e6e6" font-size="18" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">URL Shortener</text>
+<text x="164" y="930" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">URL shortening and backend</text>
+<text x="164" y="949" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">application logic.</text>
+<text x="164" y="970" fill="#e08a5f" font-size="13">novaes7be/URL--Shorter ↗</text>
+<line x1="48" y1="976" x2="432" y2="976" stroke="#3d4052" stroke-dasharray="4 4"/>
+<rect x="48" y="988" width="96" height="76" rx="8" fill="#252734" stroke="#3d4052"/>
+<text x="96" y="1033" fill="#e08a5f" font-size="18" font-weight="bold" text-anchor="middle">OTP</text>
+<text x="164" y="1008" fill="#e6e6e6" font-size="18" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">OTP Project</text>
+<text x="164" y="1030" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">One-time passwords and</text>
+<text x="164" y="1049" fill="#8b8fa3" font-size="14" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">authentication concepts.</text>
+<text x="164" y="1070" fill="#e08a5f" font-size="13">novaes7be/OTP-Project ↗</text>
+<rect x="464" y="688" width="62.4" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="495.2" y="709" fill="#e6e6e6" font-size="13" text-anchor="middle">Java</text>
+<rect x="536.4" y="688" width="122.6" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="597.6999999999999" y="709" fill="#e6e6e6" font-size="13" text-anchor="middle">Spring Boot</text>
+<rect x="669" y="688" width="105.39999999999999" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="721.7" y="709" fill="#e6e6e6" font-size="13" text-anchor="middle">Hibernate</text>
+<rect x="464" y="730" width="114" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="521" y="751" fill="#e6e6e6" font-size="13" text-anchor="middle">PostgreSQL</text>
+<rect x="588" y="730" width="88.19999999999999" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="632.1" y="751" fill="#e6e6e6" font-size="13" text-anchor="middle">MongoDB</text>
+<rect x="686.2" y="730" width="79.6" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="726" y="751" fill="#e6e6e6" font-size="13" text-anchor="middle">Docker</text>
+<rect x="775.8000000000001" y="730" width="53.8" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="802.7" y="751" fill="#e6e6e6" font-size="13" text-anchor="middle">Git</text>
+<rect x="464" y="772" width="88.19999999999999" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="508.1" y="793" fill="#e6e6e6" font-size="13" text-anchor="middle">Postman</text>
+<rect x="562.2" y="772" width="88.19999999999999" height="32" rx="16" fill="none" stroke="#3d4052"/>
+<text x="606.3000000000001" y="793" fill="#e6e6e6" font-size="13" text-anchor="middle">Flutter</text>
+<rect x="464" y="828" width="368" height="70" rx="8" fill="#33292a" stroke="#6b4433"/>
+<circle cx="492" cy="857" r="5" fill="none" stroke="#e08a5f" stroke-width="2"/><path d="M483 875 q9 -12 18 0" fill="none" stroke="#e08a5f" stroke-width="2"/>
+<text x="518" y="858" fill="#e6e6e6" font-size="16" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">Open to opportunities</text>
+<text x="518" y="880" fill="#8b8fa3" font-size="13" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">Looking to grow as a backend developer</text>
+<text x="48" y="1128" fill="#8b8fa3" font-size="12">updated on Dec 1</text>
+<text x="832" y="1128" fill="#8b8fa3" font-size="12" text-anchor="end">github.com/novaes7be</text>
+</svg>
