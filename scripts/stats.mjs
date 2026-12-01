@@ -12,13 +12,8 @@ const PROFILE = {
   role: 'Java Backend Developer',
   tagline: 'I build secure, scalable backends with Java and Spring Boot.',
   highlights: [
-<<<<<<< Updated upstream
-    ['cap', 'Multiplatform Software Development', 'Gradutation - In progress· FATEC Osasco'],
-    ['bolt', 'Java & Spring Boot', 'REST APIs · JPA · Hibernate'],
-=======
     ['cap', 'Multiplatform Software Development', 'In progress · FATEC Osasco'],
     ['bolt', 'Security-minded backend', 'TOTP · rate limiting · bytecode analysis'],
->>>>>>> Stashed changes
   ],
   whatIDo: ['REST APIs with Java and Spring Boot', 'Application security and authentication', 'Algorithms and data structures', 'Redis, PostgreSQL and Docker'],
   // [sigla, nome, descrição, repo (null = privado)]
