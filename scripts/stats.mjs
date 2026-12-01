@@ -12,7 +12,7 @@ const PROFILE = {
   role: 'Java Backend Developer',
   tagline: 'I build organized, secure and scalable backends with Java and Spring Boot.',
   highlights: [
-    ['cap', 'Software Development', 'In progress · FATEC Osasco'],
+    ['cap', 'Multiplatform Software Development', 'Gradutation - In progress· FATEC Osasco'],
     ['bolt', 'Java & Spring Boot', 'REST APIs · JPA · Hibernate'],
   ],
   whatIDo: ['REST APIs with Java and Spring Boot', 'Relational and NoSQL databases', 'Containerization with Docker', 'Mobile apps with Flutter'],
