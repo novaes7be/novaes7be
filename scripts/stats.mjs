@@ -10,19 +10,26 @@ const OUT_PROFILE = process.env.PROFILE_OUT || 'profile.svg';
 const PROFILE = {
   name: 'Bernardo Novaes',
   role: 'Java Backend Developer',
-  tagline: 'I build organized, secure and scalable backends with Java and Spring Boot.',
+  tagline: 'I build secure, scalable backends with Java and Spring Boot.',
   highlights: [
+<<<<<<< Updated upstream
     ['cap', 'Multiplatform Software Development', 'Gradutation - In progress· FATEC Osasco'],
     ['bolt', 'Java & Spring Boot', 'REST APIs · JPA · Hibernate'],
+=======
+    ['cap', 'Multiplatform Software Development', 'In progress · FATEC Osasco'],
+    ['bolt', 'Security-minded backend', 'TOTP · rate limiting · bytecode analysis'],
+>>>>>>> Stashed changes
   ],
-  whatIDo: ['REST APIs with Java and Spring Boot', 'Relational and NoSQL databases', 'Containerization with Docker', 'Mobile apps with Flutter'],
+  whatIDo: ['REST APIs with Java and Spring Boot', 'Application security and authentication', 'Algorithms and data structures', 'Redis, PostgreSQL and Docker'],
+  // [sigla, nome, descrição, repo (null = privado)]
   projects: [
-    ['RL', 'RateLimiter', 'Rate-limiting concepts and request control.', 'novaes7be/RateLimiter'],
-    ['BA', 'Biblioteca API', 'REST API for backend resource management.', 'novaes7be/Biblioteca-API'],
-    ['US', 'URL Shortener', 'URL shortening and backend application logic.', 'novaes7be/URL--Shorter'],
-    ['OTP', 'OTP Project', 'One-time passwords and authentication concepts.', 'novaes7be/OTP-Project'],
+    ['ST', 'Studiy', 'PDFs into summaries and flashcards with SM-2 spaced repetition.', null],
+    ['JD', 'jardiff', 'Bytecode diff that flags new network, exec and reflection calls.', 'novaes7be/JARDIFF'],
+    ['RL', 'RateLimiter', 'Token Bucket rate limiter with Redis and Spring interceptors.', 'novaes7be/RateLimiter'],
+    ['OTP', 'OTP Project', 'TOTP (RFC 6238) from scratch: Base32, HMAC-SHA1 and truncation.', 'novaes7be/OTP-Project'],
+    ['JQ', 'MiniJobQueue', 'Async job queue with a Redis-backed worker, built with Docker.', 'novaes7be/MiniJobQueue'],
   ],
-  stack: ['Java', 'Spring Boot', 'Hibernate', 'PostgreSQL', 'MongoDB', 'Docker', 'Git', 'Postman', 'Flutter'],
+  stack: ['Java', 'Spring Boot', 'PostgreSQL', 'Redis', 'MongoDB', 'Docker', 'Hibernate', 'Maven', 'Git'],
   callout: ['Open to opportunities', 'Looking to grow as a backend developer'],
 };
 const C = { bg: '#2b2d3a', fg: '#e6e6e6', dim: '#8b8fa3', acc: '#e08a5f', line: '#3d4052',
@@ -224,7 +231,7 @@ function renderProfile(s) {
     t(P + 48, py + 45, mono, { bold: 1, size: 18, fill: C.acc, anchor: 'middle' });
     t(P + 116, py + 20, name, { sans: 1, bold: 1, size: 18 });
     wrap(desc, 36).slice(0, 2).forEach((l, k) => t(P + 116, py + 42 + k * 19, l, { sans: 1, size: 14, fill: C.dim }));
-    t(P + 116, py + 42 + Math.min(2, wrap(desc, 36).length) * 19 + 2, repo + ' ↗', { size: 13, fill: C.acc });
+    t(P + 116, py + 42 + Math.min(2, wrap(desc, 36).length) * 19 + 2, repo ? repo + ' ↗' : 'private repository', { size: 13, fill: repo ? C.acc : C.dim });
     if (i < PROFILE.projects.length - 1) out.push(`<line x1="${P}" y1="${py + 88}" x2="${R - 32}" y2="${py + 88}" stroke="${C.line}" stroke-dasharray="4 4"/>`);
   });
   let cx = R, cy = by + 22;
