@@ -384,6 +384,8 @@
 <rect x="732" y="117" width="10" height="10" rx="2" fill="#5a3a2c"><title>2026-11-30: 10</title></rect>
 <rect x="732" y="130" width="10" height="10" rx="2" fill="#5a3a2c"><title>2026-12-01: 7</title></rect>
 <text x="735" y="152" fill="#3d4052" font-size="12">·</text>
+<text x="735" y="165" fill="#3d4052" font-size="12">·</text>
+<text x="735" y="178" fill="#3d4052" font-size="12">·</text>
 <text x="24" y="126" fill="#8b8fa3" font-size="11">Mon</text>
 <text x="24" y="152" fill="#8b8fa3" font-size="11">Wed</text>
 <text x="24" y="178" fill="#8b8fa3" font-size="11">Fri</text>
@@ -400,7 +402,7 @@
 <text x="24" y="275" fill="#8b8fa3">Active days</text>
 <text x="396" y="275" fill="#e08a5f" text-anchor="end" font-weight="bold">102/365</text>
 <text x="432" y="275" fill="#8b8fa3">Current streak</text>
-<text x="816" y="275" fill="#e08a5f" text-anchor="end" font-weight="bold">2 days</text>
+<text x="816" y="275" fill="#e08a5f" text-anchor="end" font-weight="bold">0 days</text>
 <text x="24" y="301" fill="#8b8fa3">Most active day</text>
 <text x="396" y="301" fill="#e08a5f" text-anchor="end" font-weight="bold">Nov 25, 2026 (51)</text>
 <text x="432" y="301" fill="#8b8fa3">Top repo</text>
