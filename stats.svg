@@ -386,6 +386,7 @@
 <rect x="732" y="143" width="10" height="10" rx="2" fill="#e08a5f"><title>2026-12-09: 169</title></rect>
 <rect x="732" y="156" width="10" height="10" rx="2" fill="#c2714a"><title>2026-12-10: 100</title></rect>
 <rect x="732" y="169" width="10" height="10" rx="2" fill="#5a3a2c"><title>2026-12-11: 3</title></rect>
+<text x="735" y="191" fill="#3d4052" font-size="12">·</text>
 <text x="24" y="126" fill="#8b8fa3" font-size="11">Mon</text>
 <text x="24" y="152" fill="#8b8fa3" font-size="11">Wed</text>
 <text x="24" y="178" fill="#8b8fa3" font-size="11">Fri</text>
